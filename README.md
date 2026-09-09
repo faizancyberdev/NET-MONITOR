@@ -2,63 +2,58 @@
 
 ![.NET](https://img.shields.io/badge/.NET-10.0-%23512BD4) ![Windows](https://img.shields.io/badge/Windows-10%2F11-x64-0078D6) ![License](https://img.shields.io/badge/License-MIT-green)
 
-A tiny always-on-top **network speed widget** for Windows: live ↓ download / ↑ upload, per-app speeds, ping, themes, tray. Self-contained installer — no runtime to install.
+Lightweight always-on-top network speed widget for Windows. Live ↓ download / ↑ upload speeds, per-app usage, ping, themes, and a system tray presence. Ships as a self-contained single-file installer — no runtime required.
 
 ## Features
+
 - Real-time total ↓ / ↑ speeds
-- Per-app speeds (ETW-based, smoothed)
-- Live tray tooltip while hovering
+- Per-app speeds via kernel ETW (smoothed for stable readings)
+- Live-updating tray tooltip
 - Themes: Dark, Light, Dark Purple, Follow System
 - Dock to tray, lock position, always on top, auto-start
-- Units: bytes/s or bits/s; 200 ms–5 s interval
+- Bytes or bits; 200 ms–5 s sampling interval
 
-## Requirements
-| | |
-|---|---|
-| OS | Windows 10 / 11 (x64) |
-| Runtime | None (installer is self-contained) |
-| Build only | [.NET SDK 10](https://dotnet.microsoft.com/download/dotnet/10.0) + [Inno Setup 6](https://jrsoftware.org/isinfo.php) |
+## Install
 
-> Per-app speeds need admin (ETW). App shows a hint if not elevated.
+Grab the latest installer from [Releases](https://github.com/Mrmalik47/NET-MONITOR/releases) and run it.
 
-## Download
-Each [release](https://github.com/Mrmalik47/NET-MONITOR-/releases) includes an installer + source zip.
+- **OS:** Windows 10 / 11 (x64)
+- **Runtime:** none (self-contained)
+- **Admin rights:** required for per-app speeds (ETW); otherwise total speeds still work
 
-**Latest — v1.2.4**: [`NetMonitorSetup-1.2.4.exe`](releases/NetMonitorSetup-1.2.4.exe) • SHA-256 `A89B41FB7C29A66C54F1B25DC17D4C08BBFC35B1764FA6820401A1AB327F2955`
+## Build
 
-Verify: `Get-FileHash .\NetMonitorSetup-1.2.4.exe -Algorithm SHA256`
+Requires the [.NET SDK 10](https://dotnet.microsoft.com/download/dotnet/10.0).
 
-## Build & run
 ```powershell
 dotnet run -c Release
 ```
 
-## Make a release
+## Release
+
 ```powershell
-.\build.ps1 -Version 1.2.5   # builds installer + source zip → releases\
-git tag v1.2.5 && git push origin v1.2.5
-gh release create v1.2.5 dist/NetMonitorSetup-1.2.5.exe dist/NetMonitor-1.2.5-src.zip --title "Net Monitor 1.2.5"
+.\build.ps1 -Version x.y.z   # installer + source zip → releases\
+git tag vx.y.z && git push origin vx.y.z
+gh release create vx.y.z dist/NetMonitorSetup-x.y.z.exe dist/NetMonitor-x.y.z-src.zip --title "Net Monitor x.y.z"
 ```
 
+Requires [Inno Setup 6](https://jrsoftware.org/isinfo.php) for the installer step.
+
 ## Project structure
+
 | File | Purpose |
 |---|---|
 | `Form1.cs` | Widget UI, tray, menus, drag, themes |
-| `Form1.Designer.cs` | Tray icon / menu wiring |
 | `NetworkMonitor.cs` | NIC speed sampling |
-| `ProcessNetworkMonitor.cs` | Per-app speeds (ETW-first) |
-| `EtTraceMonitor.cs` | Real-time per-PID ETW |
+| `ProcessNetworkMonitor.cs` | Per-app speeds (ETW-first, EStats fallback) |
+| `EtTraceMonitor.cs` | Real-time per-PID ETW accounting |
 | `LatencyMonitor.cs` | Ping sampling |
 | `AppTheme.cs` | Themes + WinForms theming |
 | `Settings.cs` / `SettingsForm.cs` | Persisted settings + dialog |
 | `AutoStart.cs` | Registry startup |
 | `UnitHelper.cs` | Byte/bit formatting |
-| `Program.cs` | Entry point |
-| `NetMonitor.iss` | Installer script |
 | `build.ps1` | Build/release pipeline |
 
-## Contributing
-Fork → branch → PR. Keep it minimal and fast.
-
 ## License
+
 [MIT](LICENSE)
