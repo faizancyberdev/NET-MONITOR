@@ -1,0 +1,38 @@
+# Build results
+bin/
+obj/
+publish/
+dist/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider / VSCode
+.idea/
+.vscode/
+*.swp
+
+# Visual Studio
+.vs/
+*.VisualState.xml
+TestResult.xml
+*.ReSharper
+*.Cache
+
+# Output files
+*.log
+*.pdb
+*.ilk
+*.lib
+*.exe
+*.dll
+*.deps.json
+*.runtimeconfig.json
+
+# Release artifacts are published to GitHub Releases, not committed
+releases/
+
+# Random
+*.tmp
+Thumbs.db
