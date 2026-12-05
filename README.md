@@ -15,7 +15,7 @@ Lightweight always-on-top network speed widget for Windows. Live ↓ download / 
 
 ## Install
 
-Grab the latest installer from [Releases](https://github.com/Mrmalik47/NET-MONITOR/releases) and run it.
+Grab the latest installer from [Releases](https://github.com/faizancyberdev/NET-MONITOR/releases) and run it.
 
 - **OS:** Windows 10 / 11 (x64)
 - **Runtime:** none (self-contained)

@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to Net Monitor. Releases are published to [GitHub Releases](https://github.com/Mrmalik47/NET-MONITOR/releases).
+All notable changes to Net Monitor. Releases are published to [GitHub Releases](https://github.com/faizancyberdev/NET-MONITOR/releases).
 
 ## [1.2.4] - 2026-09-09
 - Self-contained single-file x64 installer — no .NET runtime needed
@@ -51,13 +51,13 @@ All notable changes to Net Monitor. Releases are published to [GitHub Releases](
 - Initial release: always-on-top speed widget, dark theme, tray integration,
   drag to move / dock to tray, auto-start, framework-dependent installer
 
-[1.2.4]: https://github.com/Mrmalik47/NET-MONITOR/releases/tag/v1.2.4
-[1.2.3]: https://github.com/Mrmalik47/NET-MONITOR/releases/tag/v1.2.3
-[1.2.2]: https://github.com/Mrmalik47/NET-MONITOR/releases/tag/v1.2.2
-[1.2.1]: https://github.com/Mrmalik47/NET-MONITOR/releases/tag/v1.2.1
-[1.2.0]: https://github.com/Mrmalik47/NET-MONITOR/releases/tag/v1.2.0
-[1.1.3]: https://github.com/Mrmalik47/NET-MONITOR/releases/tag/v1.1.3
-[1.1.2]: https://github.com/Mrmalik47/NET-MONITOR/releases/tag/v1.1.2
-[1.1.1]: https://github.com/Mrmalik47/NET-MONITOR/releases/tag/v1.1.1
-[1.1.0]: https://github.com/Mrmalik47/NET-MONITOR/releases/tag/v1.1.0
-[1.0.0]: https://github.com/Mrmalik47/NET-MONITOR/releases/tag/v1.0.0
+[1.2.4]: https://github.com/faizancyberdev/NET-MONITOR/releases/tag/v1.2.4
+[1.2.3]: https://github.com/faizancyberdev/NET-MONITOR/releases/tag/v1.2.3
+[1.2.2]: https://github.com/faizancyberdev/NET-MONITOR/releases/tag/v1.2.2
+[1.2.1]: https://github.com/faizancyberdev/NET-MONITOR/releases/tag/v1.2.1
+[1.2.0]: https://github.com/faizancyberdev/NET-MONITOR/releases/tag/v1.2.0
+[1.1.3]: https://github.com/faizancyberdev/NET-MONITOR/releases/tag/v1.1.3
+[1.1.2]: https://github.com/faizancyberdev/NET-MONITOR/releases/tag/v1.1.2
+[1.1.1]: https://github.com/faizancyberdev/NET-MONITOR/releases/tag/v1.1.1
+[1.1.0]: https://github.com/faizancyberdev/NET-MONITOR/releases/tag/v1.1.0
+[1.0.0]: https://github.com/faizancyberdev/NET-MONITOR/releases/tag/v1.0.0
